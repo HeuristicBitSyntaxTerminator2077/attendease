@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><head><title>Debug</title></head><body>
+<h1>Env Debug</h1>
+<p id="u">-</p><p id="k">-</p>
+<script>
+document.getElementById("u").textContent=import.meta.env.VITE_SUPABASE_URL||"NOT FOUND";
+document.getElementById("k").textContent=import.meta.env.VITE_SUPABASE_ANON_KEY?"KEY FOUND":"NOT FOUND";
+</script></body></html>

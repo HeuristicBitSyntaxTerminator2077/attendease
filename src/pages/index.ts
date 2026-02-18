@@ -1,0 +1,8 @@
+export { Landing } from './Landing'
+export { Login } from './Login'
+export { Dashboard } from './Dashboard'
+export { Attendance } from './Attendance'
+export { Reports } from './Reports'
+export { Leave } from './Leave'
+export { Team } from './Team'
+export { Settings } from './Settings'
